@@ -20,6 +20,7 @@
 ## 02 计算机视觉
 
 * [章节说明](02-computer-vision/README.md)
+  * [3D Gaussian Splatting](02-computer-vision/3d-gaussian-splatting.md)
 
 ## 03 医学影像
 

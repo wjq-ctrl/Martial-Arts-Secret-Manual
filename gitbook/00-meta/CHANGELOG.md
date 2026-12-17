@@ -39,3 +39,11 @@
 - 变更：初始化本地 Git 仓库；新增 `.gitignore`；提交并推送 `gitbook/` 正式内容到 `main`。
 - 提交：`1459dda Initial GitBook textbook structure`
 - 说明：仅推送 GitBook 正式内容；预览文件、输入、备份、版本与主笔记未推送。
+
+## 2026-12-17 19:35
+
+- 类型：内容迁移
+- 输入：主笔记 `深度学习 & 计算机视觉.md` 的 3DGS 章节
+- 变更：新增 `gitbook/02-computer-vision/3d-gaussian-splatting.md`；更新 `SUMMARY.md` 与分章 README。
+- 备份：`backups/20261217_193519_before_3dgs_migration/`
+- 说明：首个教材正文样板；来源、公式和论文/代码差异已标注；尚未推送到 GitHub。
