@@ -31,3 +31,11 @@
 - 变更：加入本地 KaTeX 资源与 auto-render 插件；预览页支持行内公式与块级公式；新增 `_math_test.md` 用于公式显示验证。
 - 备份：`backups/20261217_190841_before_katex_preview/`
 - 说明：公式渲染在本地预览中已验证；正式 GitBook 站点的公式渲染仍以线上发布结果为准。
+
+## 2026-12-17 19:14
+
+- 类型：GitHub 发布准备
+- 输入：GitHub 仓库 `wjq-ctrl/Martial-Arts-Secret-Manual`
+- 变更：初始化本地 Git 仓库；新增 `.gitignore`；提交并推送 `gitbook/` 正式内容到 `main`。
+- 提交：`1459dda Initial GitBook textbook structure`
+- 说明：仅推送 GitBook 正式内容；预览文件、输入、备份、版本与主笔记未推送。
